@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Maxwell Beutel | System Administrator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="shader-canvas" aria-hidden="true"></canvas>
+    <div class="page-overlay" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <nav class="nav">
+        <div class="nav-left">
+          <a class="logo" href="#hero">MB</a>
+          <span class="location">California, Bay Area / Santa Cruz</span>
+        </div>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#collaboration">Built with ChatGPT</a>
+          <a href="#contact">Contact</a>
+          <button class="copy-email" type="button" data-email="maxwell@itsthesolution.net">
+            Copy email
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="section hero">
+        <div class="glass-card hero-card">
+          <p class="eyebrow">System Administrator</p>
+          <h1>Maxwell Beutel</h1>
+          <p class="lead">
+            Practical infrastructure operator focused on Microsoft 365, identity, and secure
+            operations for growing MSP environments.
+          </p>
+          <div class="quick-links">
+            <a class="button" href="https://www.linkedin.com/in/maxwell-beutel" target="_blank" rel="noreferrer">
+              LinkedIn
+            </a>
+            <a class="button ghost" href="https://itsthesolution.net" target="_blank" rel="noreferrer">
+              ITS Website
+            </a>
+            <a class="button ghost" href="#projects">View projects</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="glass-card">
+          <h2>What I do</h2>
+          <p>
+            I keep infrastructure stable, secure, and predictable for Infrastructure Technology
+            Systems, Inc. (ITS). I work hands-on across identity, servers, virtualization, and
+            networking while keeping ticket flow and documentation tight.
+          </p>
+          <ul class="bullet-grid">
+            <li>Microsoft 365 and Entra ID provisioning and lifecycle support.</li>
+            <li>Windows Server, AD, and hybrid identity troubleshooting.</li>
+            <li>Virtualization across VMware and Hyper-V.</li>
+            <li>MSP workflow polish for Autotask, TimeZest, and IT Glue.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <div class="glass-card">
+          <h2>Experience</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <h3>System Administrator</h3>
+                <p class="meta">Infrastructure Technology Systems, Inc. (ITS)</p>
+                <ul>
+                  <li>Operate M365 and Entra ID for mid-market MSP clients.</li>
+                  <li>Design remediation workflows for security posture improvements.</li>
+                  <li>Run virtualization and storage management for steady uptime.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <h3>Infrastructure Support</h3>
+                <p class="meta">Bay Area and Santa Cruz region</p>
+                <ul>
+                  <li>Network refreshes across UniFi, SonicWall, and Cisco gear.</li>
+                  <li>Backup, recovery, and access control planning.</li>
+                  <li>Automation with PowerShell and Python for repeatable tasks.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="glass-card">
+          <h2>How I work</h2>
+          <div class="skills-grid">
+            <div>
+              <h3>Core platforms</h3>
+              <ul>
+                <li>Microsoft 365, Entra ID, Exchange Online</li>
+                <li>Windows Server, Active Directory, Group Policy</li>
+                <li>VMware, Hyper-V, Veeam</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Networking</h3>
+              <ul>
+                <li>UniFi, SonicWall, Cisco switching</li>
+                <li>VPNs, VLAN segmentation, firewall rules</li>
+                <li>Monitoring and alerting workflow design</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Automation</h3>
+              <ul>
+                <li>PowerShell playbooks and modular scripts</li>
+                <li>Python integrations for reports</li>
+                <li>Ticket workflow tuning in Autotask</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Security mindset</h3>
+              <ul>
+                <li>EDR rollouts and hardening</li>
+                <li>Phishing simulation programs</li>
+                <li>Least privilege and access reviews</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="glass-card">
+          <h2>What I’ve shipped</h2>
+          <div class="projects-grid">
+            <article class="project-card">
+              <h3>Autotask incoming email processing</h3>
+              <p>
+                Captures customer replies as ticket notes without flooding technician inboxes.
+              </p>
+              <span class="tag">MSP Workflow</span>
+            </article>
+            <article class="project-card">
+              <h3>AI Email-to-Account Provisioning Tool</h3>
+              <p>
+                Prototype for onboarding automation that verifies requester identity, creates
+                M365 users, and logs actions.
+              </p>
+              <span class="tag">Automation</span>
+            </article>
+            <article class="project-card">
+              <h3>Interview prep cheat sheets</h3>
+              <p>
+                Virtualization concepts translated into plain language for quick study guides.
+              </p>
+              <span class="tag">Knowledge Ops</span>
+            </article>
+            <article class="project-card">
+              <h3>U.S. county inflation analysis</h3>
+              <p>
+                Python pipeline and dashboards for a data analytics capstone.
+              </p>
+              <span class="tag">Data</span>
+            </article>
+            <article class="project-card">
+              <h3>Tech by Night</h3>
+              <p>
+                Ticket intake website for friends and family with streamlined routing.
+              </p>
+              <span class="tag">Support</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="collaboration" class="section">
+        <div class="glass-card">
+          <h2>Built with ChatGPT</h2>
+          <p>
+            I use ChatGPT for rapid research, workflow tuning, and validation. The goal is less
+            friction and more consistency across MSP operations.
+          </p>
+          <div class="collaboration-grid">
+            <div>
+              <h3>Operational wins</h3>
+              <ul>
+                <li>Ticket workflows mapped for less manual triage.</li>
+                <li>Standardized onboarding and offboarding checklists.</li>
+                <li>Documentation quality checks and language cleanup.</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Recent builds</h3>
+              <ul>
+                <li>Autotask reply capture to ticket notes.</li>
+                <li>AI Email-to-Account provisioning workflow ideas.</li>
+                <li>Interview prep cheat sheets for virtualization.</li>
+                <li>Data analytics capstone validation.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="glass-card contact-card">
+          <h2>Contact</h2>
+          <p>
+            Ready to collaborate on reliable infrastructure or MSP process improvements.
+          </p>
+          <div class="contact-actions">
+            <a class="button" href="mailto:maxwell@itsthesolution.net">Email me</a>
+            <span class="contact-email">maxwell@itsthesolution.net</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2024 Maxwell Beutel. Built with ChatGPT.</p>
+    </footer>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
